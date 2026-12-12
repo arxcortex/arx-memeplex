@@ -647,6 +647,33 @@
             }
           }
         }
+      },
+      "papers": {
+        "type": "array",
+        "description": "Optional. Research papers about the idea, shown as links in the side panel. Added through data updates only; the page has no paper URLs built in.",
+        "items": {
+          "type": "object",
+          "required": [
+            "title",
+            "url"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "url": {
+              "type": "string",
+              "pattern": "^https?://\\S+$"
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 240
+            }
+          }
+        }
       }
     }
   }

@@ -193,6 +193,11 @@ footer{position:absolute;right:32px;bottom:20px;z-index:10;font-family:var(--mon
 #help .x{position:absolute;top:12px;right:14px;background:none;border:1px solid var(--rule);color:var(--amber);font-family:var(--mono);width:26px;height:26px;cursor:pointer}
 #panel .plain{font-size:20px;line-height:1.4;margin-top:14px}
 #panel .pq{margin:14px 0 4px;padding:2px 0 2px 12px;border-left:2px solid var(--amber)}#panel .pq blockquote{margin:0;font-style:italic;font-size:17px;line-height:1.4;color:var(--ink)}#panel .pq figcaption{margin-top:5px;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--ink-dim)}#panel .pq a{color:var(--amber-bright)}
+#panel .ppr{display:block;margin:0 0 10px;padding:8px 12px;border:1px solid var(--rule);border-left:2px solid var(--amber);text-decoration:none!important;color:var(--ink)}
+#panel .ppr:hover,#panel .ppr:focus-visible{border-color:var(--amber)}#panel .ppr:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+#panel .ppr .pt{display:block;font-size:17px;line-height:1.3;color:var(--amber-bright)}#panel .ppr:hover .pt{text-decoration:underline;text-underline-offset:3px}
+#panel .ppr .pe{font-family:var(--mono);font-size:12px;margin-left:4px;opacity:.8}
+#panel .ppr .pn{display:block;font-size:14px;line-height:1.35;font-style:italic;color:var(--ink-dim);margin-top:3px}
 #panel .vid{margin:0 0 14px;max-width:100%}#panel .vid.short{width:min(100%,220px)}
 #panel .vbox{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--rule);border-left:2px solid var(--amber);overflow:hidden;padding:0;margin:0}#panel .vid.short .vbox{aspect-ratio:9/16}
 #panel button.vplay{cursor:pointer;font:inherit;color:inherit}#panel button.vplay:hover,#panel button.vplay:focus-visible{border-color:var(--amber);outline:none}#panel button.vplay:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
@@ -739,6 +744,12 @@ const videosHtml = d => { const vs = videosOf(d); if (!vs.length) return '';
   return '<div class="k">Videos</div><div class="vids">' + vs.map(v => { const t = v.title || 'Video on ' + d.name;
     return '<div class="vid' + (v.short ? ' short' : '') + '"><button type="button" class="vbox vplay" data-vid="' + esc(v.id) + '" data-vt="' + esc(t) + '" aria-label="Play: ' + esc(t) + '"><img src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="pb"></span></button>'
       + '<div class="vt">' + esc(t) + '</div><a class="vw" href="https://www.youtube.com/watch?v=' + esc(v.id) + '" target="_blank" rel="noopener">Watch on YouTube</a></div>'; }).join('') + '</div>'; };
+/* Optional RESEARCH PAPERS: ideas.json may carry papers:[{title,url,note?}]. Nothing is wired in here; add or remove papers by editing ideas.json on GitHub. */
+const papersOf = d => (Array.isArray(d.papers) ? d.papers : []).filter(p => p && typeof p === 'object' && typeof p.title === 'string' && p.title.trim() && typeof p.url === 'string' && /^https?:\/\/\S+$/i.test(p.url.trim()));
+const papersHtml = d => { const ps = papersOf(d); if (!ps.length) return '';
+  return '<div class="k">Research papers</div><div class="pprs">' + ps.map(p => '<a class="ppr" href="' + esc(p.url.trim()) + '" target="_blank" rel="noopener">'
+    + '<span class="pt">' + esc(p.title.trim()) + '<span class="pe" aria-hidden="true">&#8599;</span></span>'
+    + (typeof p.note === 'string' && p.note.trim() ? '<span class="pn">' + esc(p.note.trim()) + '</span>' : '') + '</a>').join('') + '</div>'; };
 function wireVideos() { panel.querySelectorAll('button.vplay').forEach(b => {
   ['pointerdown', 'pointerup'].forEach(ev => b.addEventListener(ev, e => e.stopPropagation()));
   b.addEventListener('click', e => { e.stopPropagation(); const f = document.createElement('iframe'), box = document.createElement('div'); box.className = 'vbox';
@@ -834,6 +845,7 @@ function renderPanel(d) {
    <div class="k">Why these scores</div>${rated.map(a => `<p class="why"><b>${esc(a.label)}</b> ${esc(d.rationale[a.id] || '')}</p>`).join('')}
    ${zeros.length ? `<details><summary>Why the zeros (${zeros.length})</summary>${zeros.map(a => `<p class="why"><b>${esc(a.label)}</b> ${esc((d.rationale || {})[a.id] || '')}</p>`).join('')}</details>` : ''}
    <div class="k">Arx stories</div>${(d.stories || []).length ? d.stories.map(s => `<p><a href="${STORY_BASE}${encodeURIComponent(s)}/" target="_blank" rel="noopener">${esc(s.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/-/g, ' '))}</a></p>`).join('') : '<p class="muted">No dispatches filed yet.</p>'}
+   ${papersHtml(d)}
    ${videosHtml(d)}
    <div class="k">Sources</div>${(d.sources || []).map(u => `<p><a href="${esc(u)}" target="_blank" rel="noopener">${esc(decodeURIComponent(u.replace(/^https?:\/\//, '')))}</a></p>`).join('')}
    <p class="yt"><a href="${ytUrl(d)}" target="_blank" rel="noopener">Search on YouTube</a></p>`;

@@ -633,6 +633,12 @@
     }
    ]
   },
+  "papers": [
+   {
+    "title": "Mani and the Making of Manichaeism",
+    "url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+   }
+  ],
   "edge_notes": {
    "jewish_apocalypticism": {
     "status": "documented",
@@ -735,7 +741,13 @@
      "note": "Named in the Grokipedia article “Hermeticism”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "How Wicca Was Assembled",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1954-how-wicca-was-assembled/"
+   }
+  ]
  },
  {
   "id": "augustinian_grace",
@@ -1044,7 +1056,13 @@
      "note": "Named in the Grokipedia article “Renaissance humanism”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "Erasmus and the Reformers",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1516-erasmus-and-the-reformers/"
+   }
+  ]
  },
  {
   "id": "cartesian_dualism",
@@ -1568,6 +1586,12 @@
   ],
   "domain": [
    "philosophy"
+  ],
+  "papers": [
+   {
+    "title": "Spinoza to Hegel: The Pantheism Controversy",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1785-spinoza-to-hegel-the-pantheism-controversy/"
+   }
   ],
   "edge_notes": {
    "spinozism": {
@@ -3031,7 +3055,13 @@
      "note": "Named in the Grokipedia article “Calvinism”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "Erasmus and the Reformers",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1516-erasmus-and-the-reformers/"
+   }
+  ]
  },
  {
   "id": "positivism",
@@ -3436,6 +3466,12 @@
     }
    ]
   },
+  "papers": [
+   {
+    "title": "Mani and the Making of Manichaeism",
+    "url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+   }
+  ],
   "edge_notes": {
    "second_temple_judaism": {
     "status": "direct",
@@ -4339,6 +4375,12 @@
   ],
   "aliases": [
    "Lutheranism"
+  ],
+  "papers": [
+   {
+    "title": "Erasmus and the Reformers",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1516-erasmus-and-the-reformers/"
+   }
   ],
   "edge_notes": {
    "renaissance_humanism": {
@@ -5642,7 +5684,13 @@
      "note": "Named in the Grokipedia article “Buddhism by country”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "Mani and the Making of Manichaeism",
+    "url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+   }
+  ]
  },
  {
   "id": "upanishadic_brahman",
@@ -8518,6 +8566,12 @@
   "domain": [
    "religion"
   ],
+  "papers": [
+   {
+    "title": "Mani and the Making of Manichaeism",
+    "url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+   }
+  ],
   "edge_notes": {
    "buddhas_dharma": {
     "status": "documented",
@@ -8982,6 +9036,12 @@
     }
    ]
   },
+  "papers": [
+   {
+    "title": "Spinoza to Hegel: The Pantheism Controversy",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1785-spinoza-to-hegel-the-pantheism-controversy/"
+   }
+  ],
   "edge_notes": {
    "rabbinic_judaism": {
     "status": "influence",
@@ -9081,7 +9141,13 @@
      "note": "Named in the Grokipedia article “Transcendental idealism”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "Spinoza to Hegel: The Pantheism Controversy",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1785-spinoza-to-hegel-the-pantheism-controversy/"
+   }
+  ]
  },
  {
   "id": "scottish_common_sense_realism",
@@ -11748,7 +11814,13 @@
      "note": "Named in the Grokipedia article “Wicca”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "How Wicca Was Assembled",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1954-how-wicca-was-assembled/"
+   }
+  ]
  },
  {
   "id": "old_norse_religion",
