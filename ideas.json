@@ -9046,6 +9046,12 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "t8D4gGFlvYU",
+    "title": "The Confession That Backfired: Spinoza to Hegel and the Pantheism Controversy"
+   }
+  ],
   "papers": [
    {
     "title": "Spinoza to Hegel: The Pantheism Controversy",
@@ -40701,6 +40707,13 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "QjpGahoiwwg",
+    "title": "Sea Power: The Book That Sparked a Naval Arms Race",
+    "short": true
+   }
+  ],
   "edge_notes": {},
   "parent_note": "Grokipedia says Mahan drew on naval history and the strategist Jomini, who is not a node, so it has no parent here. A link from freedom_of_the_seas or mare_clausum would be resemblance only and is held.",
   "ratings": {
@@ -41680,6 +41693,13 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "PRjqGZkKWhs",
+    "title": "Anacyclosis: Polybius and the Wheel That Turns Every Regime",
+    "short": true
+   }
+  ],
   "edge_notes": {
    "mixed_government": {
     "status": "documented",
@@ -41800,6 +41820,12 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "JCZ_jEMUQQ8",
+    "title": "From the Wheel of Regimes to the Managerial State: Elite Theory and Regime Cycles"
+   }
+  ],
   "edge_notes": {
    "mixed_government": {
     "status": "documented",
