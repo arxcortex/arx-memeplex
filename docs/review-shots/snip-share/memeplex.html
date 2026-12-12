@@ -193,6 +193,14 @@ footer{position:absolute;right:32px;bottom:20px;z-index:10;font-family:var(--mon
 #help .x{position:absolute;top:12px;right:14px;background:none;border:1px solid var(--rule);color:var(--amber);font-family:var(--mono);width:26px;height:26px;cursor:pointer}
 #panel .plain{font-size:20px;line-height:1.4;margin-top:14px}
 #panel .pq{margin:14px 0 4px;padding:2px 0 2px 12px;border-left:2px solid var(--amber)}#panel .pq blockquote{margin:0;font-style:italic;font-size:17px;line-height:1.4;color:var(--ink)}#panel .pq figcaption{margin-top:5px;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--ink-dim)}#panel .pq a{color:var(--amber-bright)}
+#panel .vid{margin:0 0 14px;max-width:100%}#panel .vid.short{width:min(100%,220px)}
+#panel .vbox{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--rule);border-left:2px solid var(--amber);overflow:hidden;padding:0;margin:0}#panel .vid.short .vbox{aspect-ratio:9/16}
+#panel button.vplay{cursor:pointer;font:inherit;color:inherit}#panel button.vplay:hover,#panel button.vplay:focus-visible{border-color:var(--amber);outline:none}#panel button.vplay:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+#panel .vbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}#panel .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#panel .vbox .pb{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(10,10,12,.78);border:1px solid var(--amber)}#panel .vbox .pb::after{content:'';position:absolute;left:21px;top:15px;border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent var(--amber-bright)}
+#panel .vbox:hover .pb{background:var(--amber)}#panel .vbox:hover .pb::after{border-left-color:#0a0a0c}
+#panel .vt{font-size:16px;line-height:1.3;margin-top:7px;color:var(--ink)}
+#panel .vid .vw{display:inline-block;margin-top:4px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}#panel .vid .vw:hover{color:var(--amber)}
 #panel .detail{font-size:15px;line-height:1.4;color:var(--ink-dim);margin-top:8px}
 #panel .scale{font-size:14px;line-height:1.4;color:var(--ink-dim);margin:0 0 8px}
 #panel .badge{display:inline-block;font-family:var(--mono);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--bg);background:var(--amber);padding:3px 7px;margin-top:8px}
@@ -718,6 +726,25 @@ applyLens('');
 /* ---------- Panel ---------- */
 const panel = document.getElementById('panel');
 /* YouTube search link: plain search URL, no embed, no API key. Adds a context word so the results are about the idea. */
+/* Optional VIDEOS: ideas.json may carry videos:[{id,title,short?}]. Nothing is wired in here; add or remove videos by editing ideas.json on GitHub.
+   Shows a click-to-play preview card; the youtube-nocookie iframe loads only after the click. */
+const YT_ID = /^[A-Za-z0-9_-]{11}$/;
+const ytId = v => { if (!v || typeof v !== 'object') return ''; let id = String(v.id || '');
+  if (!YT_ID.test(id)) { id = ''; try { const u = new URL(String(v.url || '')), h = u.hostname.replace(/^(www|m)\./, '');
+    if (h === 'youtu.be') id = u.pathname.slice(1).split('/')[0];
+    else if (h === 'youtube.com' || h === 'youtube-nocookie.com') id = u.searchParams.get('v') || (u.pathname.match(/^\/(?:shorts|embed|live)\/([^/?#]+)/) || [])[1] || ''; } catch (e) {} }
+  return YT_ID.test(id) ? id : ''; };
+const videosOf = d => (Array.isArray(d.videos) ? d.videos : []).map(v => ({ id: ytId(v), title: String((v && v.title) || '').trim(), short: !!(v && v.short) })).filter(v => v.id);
+const videosHtml = d => { const vs = videosOf(d); if (!vs.length) return '';
+  return '<div class="k">Videos</div><div class="vids">' + vs.map(v => { const t = v.title || 'Video on ' + d.name;
+    return '<div class="vid' + (v.short ? ' short' : '') + '"><button type="button" class="vbox vplay" data-vid="' + esc(v.id) + '" data-vt="' + esc(t) + '" aria-label="Play: ' + esc(t) + '"><img src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="pb"></span></button>'
+      + '<div class="vt">' + esc(t) + '</div><a class="vw" href="https://www.youtube.com/watch?v=' + esc(v.id) + '" target="_blank" rel="noopener">Watch on YouTube</a></div>'; }).join('') + '</div>'; };
+function wireVideos() { panel.querySelectorAll('button.vplay').forEach(b => {
+  ['pointerdown', 'pointerup'].forEach(ev => b.addEventListener(ev, e => e.stopPropagation()));
+  b.addEventListener('click', e => { e.stopPropagation(); const f = document.createElement('iframe'), box = document.createElement('div'); box.className = 'vbox';
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.vid + '?autoplay=1&rel=0'; f.title = b.dataset.vt;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
+    box.appendChild(f); b.replaceWith(box); }); }); }
 const ytUrl = d => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(d.name);
 const thrivesList = d => ((d.thrives_in || {}).places || []);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -807,8 +834,10 @@ function renderPanel(d) {
    <div class="k">Why these scores</div>${rated.map(a => `<p class="why"><b>${esc(a.label)}</b> ${esc(d.rationale[a.id] || '')}</p>`).join('')}
    ${zeros.length ? `<details><summary>Why the zeros (${zeros.length})</summary>${zeros.map(a => `<p class="why"><b>${esc(a.label)}</b> ${esc((d.rationale || {})[a.id] || '')}</p>`).join('')}</details>` : ''}
    <div class="k">Arx stories</div>${(d.stories || []).length ? d.stories.map(s => `<p><a href="${STORY_BASE}${encodeURIComponent(s)}/" target="_blank" rel="noopener">${esc(s.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/-/g, ' '))}</a></p>`).join('') : '<p class="muted">No dispatches filed yet.</p>'}
+   ${videosHtml(d)}
    <div class="k">Sources</div>${(d.sources || []).map(u => `<p><a href="${esc(u)}" target="_blank" rel="noopener">${esc(decodeURIComponent(u.replace(/^https?:\/\//, '')))}</a></p>`).join('')}
    <p class="yt"><a href="${ytUrl(d)}" target="_blank" rel="noopener">Search on YouTube</a></p>`;
+  wireVideos();
   panel.querySelector('.close').onclick = closePanel;
   panel.querySelector('[data-act=compare]').onclick = () => startCompare(d.id);
   panel.querySelector('[data-act=lineage]').onclick = () => traceLineage(d.id);

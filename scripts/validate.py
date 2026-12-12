@@ -121,6 +121,20 @@ for d in ideas:
     if not isinstance(q.get(k),str) or not q[k].strip(): E.append(f"{d['id']}: quote needs {k}")
   if len(q.get("text") or "")>300: E.append(f"{d['id']}: quote text >300")
   if not str(q.get("src","")).startswith("https://") or "wikipedia.org" in str(q.get("src","")): E.append(f"{d['id']}: quote src must be https and not Wikipedia")
+# videos: optional YouTube videos shown as click-to-play cards (id = 11-char YouTube id, title, optional short bool)
+for d in ideas:
+  vs=d.get("videos")
+  if vs is None: continue
+  if not isinstance(vs,list) or not vs: E.append(f"{d['id']}: videos must be a non-empty list"); continue
+  seen=set()
+  for x in vs:
+    if not isinstance(x,dict): E.append(f"{d['id']}: video must be an object"); continue
+    for k in set(x)-{"id","title","short"}: E.append(f"{d['id']}: video field {k} not allowed")
+    if not isinstance(x.get("id"),str) or not re.fullmatch(r"[A-Za-z0-9_-]{11}",x["id"]): E.append(f"{d['id']}: video id must be 11 chars of A-Z a-z 0-9 _ -")
+    elif x["id"] in seen: E.append(f"{d['id']}: duplicate video {x['id']}")
+    else: seen.add(x["id"])
+    if not isinstance(x.get("title"),str) or not x["title"].strip() or len(x["title"])>120: E.append(f"{d['id']}: video title missing or >120")
+    if "short" in x and not isinstance(x["short"],bool): E.append(f"{d['id']}: video short must be bool")
 # national.json: National view Religion/Philosophy lists per country
 if os.path.exists(B+"national.json"):
   nat=json.load(open(B+"national.json")); pcs=[c["id"] for c in json.load(open(B+"politics.json"))["countries"]] if os.path.exists(B+"politics.json") else None
