@@ -38,7 +38,7 @@ Axis-specific anchors:
 | nietzsche | Will to power, revaluation of values | Christian or utilitarian egalitarian morality |
 | humor *(register)* | The idea lives in jokes (meme culture) | Humorless solemnity *as a stated principle* (rare; usually use 0) |
 | irony *(register)* | Post-irony, Romantic irony | Militant sincerity *as a stated principle* |
-| critical_theory | Frankfurt School (root idea), Foucauldian power analysis | Explicit defense of norms as natural and power-neutral |
+| critical_theory | Postmodernism (root idea), Frankfurt School, Foucauldian power analysis | Explicit defense of norms as natural and power-neutral |
 | hierarchy *(stance)* | Strongly favors ranked order: Neoplatonic chain of being, Neoreaction, Counter-Reformation Catholicism | Strongly opposes ranked order: Marxism, anarchism |
 | abstraction *(stance)* | Reality is fundamentally ideas, mind or spirit: Platonic Forms, Neoplatonism, Hegel | Reality is fundamentally matter: Epicurean atomism, Marxism |
 
@@ -58,7 +58,7 @@ Registers (`group: "register"`: **humor** and **irony**) describe the tone an id
 - Share card: no register rows on a root idea's card; a comparison omits register rows whenever either idea is a root.
 - Lens coloring: when a register is the active lens, root stars render neutral grey.
 
-Critical theory is a **tradition**, not a register. Its root idea is the Frankfurt School (`root_axis: "critical_theory"`). A root's `root_axis` does not have to match its own id.
+Critical theory is a **tradition**, not a register. Its root idea is postmodernism (`root_axis: "critical_theory"`); the Frankfurt School is a regular idea node scored +5 on it. A root's `root_axis` does not have to match its own id.
 
 ## Hierarchy stance
 

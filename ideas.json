@@ -633,6 +633,12 @@
     }
    ]
   },
+  "papers": [
+   {
+    "title": "Mani and the Making of Manichaeism",
+    "url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+   }
+  ],
   "edge_notes": {
    "jewish_apocalypticism": {
     "status": "documented",
@@ -735,7 +741,13 @@
      "note": "Named in the Grokipedia article “Hermeticism”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "How Wicca Was Assembled",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1954-how-wicca-was-assembled/"
+   }
+  ]
  },
  {
   "id": "augustinian_grace",
@@ -1044,7 +1056,13 @@
      "note": "Named in the Grokipedia article “Renaissance humanism”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "Erasmus and the Reformers",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1516-erasmus-and-the-reformers/"
+   }
+  ]
  },
  {
   "id": "cartesian_dualism",
@@ -1569,6 +1587,12 @@
   "domain": [
    "philosophy"
   ],
+  "papers": [
+   {
+    "title": "Spinoza to Hegel: The Pantheism Controversy",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1785-spinoza-to-hegel-the-pantheism-controversy/"
+   }
+  ],
   "edge_notes": {
    "spinozism": {
     "status": "documented",
@@ -2008,8 +2032,8 @@
  {
   "id": "frankfurt_school",
   "name": "Frankfurt School critical theory",
-  "root": true,
-  "root_axis": "critical_theory",
+  "root": false,
+  "root_axis": null,
   "year": 1923,
   "year_approx": false,
   "place": "Frankfurt am Main",
@@ -2120,8 +2144,8 @@
  {
   "id": "postmodernism",
   "name": "Postmodernism",
-  "root": false,
-  "root_axis": null,
+  "root": true,
+  "root_axis": "critical_theory",
   "year": 1979,
   "year_approx": false,
   "place": null,
@@ -2156,7 +2180,7 @@
    "nietzsche": 4,
    "humor": 0,
    "irony": 4,
-   "critical_theory": 4,
+   "critical_theory": 5,
    "hierarchy": -4,
    "abstraction": 0,
    "confucianism": 0,
@@ -2181,7 +2205,7 @@
    "nietzsche": "Builds on Nietzsche's tracing of moral values back to power and point of view.",
    "humor": "Not expressed through jokes or play.",
    "irony": "Uses mixing, quotation and play as methods.",
-   "critical_theory": "Foucault's study of how power shapes what counts as knowledge is central to it.",
+   "critical_theory": "Foucault's study of how power shapes what counts as knowledge is central to it, and it anchors the critical theory tradition on the map.",
    "hierarchy": "Distrusts grand narratives and the ranked opposites (like reason over feeling) behind them.",
    "abstraction": "Doubts both idealism and materialism as grand stories about reality: mixed.",
    "confucianism": "No real link to Confucianism.",
@@ -2363,7 +2387,8 @@
    "will_to_power",
    "neoliberalism",
    "postmodernism",
-   "accelerationism"
+   "accelerationism",
+   "elite_theory"
   ],
   "plain": "Neoreactionaries reject democracy and propose rule by a single leader or a company-like state instead.",
   "summary": "Neoreactionaries reject democracy and propose rule modeled on monarchy or the corporation.",
@@ -2444,6 +2469,15 @@
      "note": "Named in the Grokipedia article “Dark Enlightenment”."
     }
    ]
+  },
+  "edge_notes": {
+   "elite_theory": {
+    "status": "direct",
+    "type": "documented reading",
+    "strength": "moderate",
+    "src": "https://www.unqualified-reservations.org/2007/07/democracy-as-adaptive-fiction/",
+    "note": "Moldbug (July 25, 2007) names Mosca's political formula and recommends Burnham's The Machiavellians as its summary; Yarvin cites Mosca again in Gray Mirror (2020)."
+   }
   }
  },
  {
@@ -3031,7 +3065,13 @@
      "note": "Named in the Grokipedia article “Calvinism”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "Erasmus and the Reformers",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1516-erasmus-and-the-reformers/"
+   }
+  ]
  },
  {
   "id": "positivism",
@@ -3436,6 +3476,12 @@
     }
    ]
   },
+  "papers": [
+   {
+    "title": "Mani and the Making of Manichaeism",
+    "url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+   }
+  ],
   "edge_notes": {
    "second_temple_judaism": {
     "status": "direct",
@@ -4339,6 +4385,12 @@
   ],
   "aliases": [
    "Lutheranism"
+  ],
+  "papers": [
+   {
+    "title": "Erasmus and the Reformers",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1516-erasmus-and-the-reformers/"
+   }
   ],
   "edge_notes": {
    "renaissance_humanism": {
@@ -5642,7 +5694,13 @@
      "note": "Named in the Grokipedia article “Buddhism by country”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "Mani and the Making of Manichaeism",
+    "url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+   }
+  ]
  },
  {
   "id": "upanishadic_brahman",
@@ -8518,6 +8576,12 @@
   "domain": [
    "religion"
   ],
+  "papers": [
+   {
+    "title": "Mani and the Making of Manichaeism",
+    "url": "https://arxcortex.github.io/arxstories/atlas/240-mani-and-the-making-of-manichaeism/"
+   }
+  ],
   "edge_notes": {
    "buddhas_dharma": {
     "status": "documented",
@@ -8982,6 +9046,18 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "t8D4gGFlvYU",
+    "title": "The Confession That Backfired: Spinoza to Hegel and the Pantheism Controversy"
+   }
+  ],
+  "papers": [
+   {
+    "title": "Spinoza to Hegel: The Pantheism Controversy",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1785-spinoza-to-hegel-the-pantheism-controversy/"
+   }
+  ],
   "edge_notes": {
    "rabbinic_judaism": {
     "status": "influence",
@@ -9081,7 +9157,13 @@
      "note": "Named in the Grokipedia article “Transcendental idealism”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "Spinoza to Hegel: The Pantheism Controversy",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1785-spinoza-to-hegel-the-pantheism-controversy/"
+   }
+  ]
  },
  {
   "id": "scottish_common_sense_realism",
@@ -10289,12 +10371,26 @@
   "modern_politics": true,
   "historically_established": true,
   "edge_notes": {
-   "straussianism": {
-    "status": "influence",
+   "new_deal_liberalism": {
+    "status": "documented",
+    "type": "descent",
+    "strength": "strong",
+    "src": "https://grokipedia.com/page/Neoconservatism",
+    "note": "Harrington applied the label in 1973 to 'former liberals' who soured on the New Left; Podhoretz and Bell came from 'New Deal liberal backgrounds'."
+   },
+   "shachtmanism": {
+    "status": "documented",
     "type": "influence",
     "strength": "moderate",
-    "src": "https://grokipedia.com/page/Leo_Strauss",
-    "note": "Irving Kristol 'engaged directly with Strauss's ideas'; Wolfowitz 'was influenced by Leo Strauss'. Strauss's page says direct policy links 'often overlook his primary focus' on philosophy.",
+    "src": "https://grokipedia.com/page/Max_Shachtman",
+    "note": "Shachtman's followers in Social Democrats, USA 'exerted influence on key neoconservatives such as Jeane Kirkpatrick'; the page calls the tie indirect, via 'shared emphases on militant anti-Stalinism'."
+   },
+   "straussianism": {
+    "status": "documented",
+    "type": "influence",
+    "strength": "moderate",
+    "src": "https://www.commentary.org/articles/irving-kristol/persecution-and-the-art-of-writing-by-leo-strauss/",
+    "note": "Kristol's October 1952 Commentary review found Strauss's thesis 'astonishingly plausible'. A later, partial influence through Kristol and Strauss's students on a movement formed in New York journals.",
     "contested": true
    },
    "cold_war_liberalism": {
@@ -10312,7 +10408,8 @@
     "note": "Neoconservatives 'fused Wilsonian idealism with assertive power projection' ('Wilsonianism with teeth'); the Neoconservatism page says it tempers Wilson by rejecting multilateralism.",
     "contested": true
    }
-  }
+  },
+  "parent_note": "Strauss is a later, partial influence: the movement formed among City College ex-Trotskyists, Commentary, The Public Interest (1965) and Jackson Democrats. Wolfowitz took 'two terrific courses' from Strauss but called a policy link 'just laughable'; Wohlstetter chaired his thesis. No documented edge from value_pluralism."
  },
  {
   "id": "paleoconservatism",
@@ -11748,7 +11845,13 @@
      "note": "Named in the Grokipedia article “Wicca”."
     }
    ]
-  }
+  },
+  "papers": [
+   {
+    "title": "How Wicca Was Assembled",
+    "url": "https://arxcortex.github.io/arxstories/atlas/1954-how-wicca-was-assembled/"
+   }
+  ]
  },
  {
   "id": "old_norse_religion",
@@ -20557,7 +20660,8 @@
   ],
   "parents": [
    "nationalism",
-   "shinto"
+   "shinto",
+   "yoshida_doctrine"
   ],
   "plain": "LDP's hawkish wing: revise the postwar constitution, strengthen defense, honor the Imperial family and war dead, revive the economy.",
   "summary": "Organized through Nippon Kaigi (1997) and led by Abe, it shaped Japan 2012–2020; Takaichi became prime minister in October 2025.",
@@ -20637,6 +20741,13 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "6I_FsykZwFc",
+    "title": "What Is Abe-Line Conservatism?",
+    "short": true
+   }
+  ],
   "edge_notes": {
    "nationalism": {
     "status": "direct",
@@ -20649,6 +20760,13 @@
     "type": "tradition",
     "src": "https://grokipedia.com/page/Nippon_Kaigi",
     "note": "Its principles 'integrate Shinto-influenced values with modern policy demands'."
+   },
+   "yoshida_doctrine": {
+    "status": "documented",
+    "type": "reaction",
+    "strength": "moderate",
+    "src": "https://grokipedia.com/page/Shinzo_Abe",
+    "note": "Grokipedia describes Abe's security doctrine as 'a shift from the Yoshida Doctrine's reliance on the US for security'. Abe revised the small-force and US-reliance pillars and kept the alliance."
    }
   },
   "party_alignment_jp": {
@@ -20658,7 +20776,8 @@
    "note": "The LDP's conservative wing; Takaichi's 2025 win marked 'a shift toward hawkish nationalism'."
   },
   "modern_politics": true,
-  "historically_established": false
+  "historically_established": false,
+  "parent_note": "The Yoshida edge is a reaction to its small-force, US-reliant pillars, not to the alliance. Kishi, Abe's maternal grandfather and an anti-Yoshida conservative in 1954, has no node; his line is the factional bridge."
  },
  {
   "id": "constitutional_pacifism",
@@ -22920,7 +23039,8 @@
    "Francesco Guicciardini"
   ],
   "parents": [
-   "florentine_civic_humanism"
+   "florentine_civic_humanism",
+   "anacyclosis"
   ],
   "plain": "Machiavelli's case for republics: armed citizens, balanced institutions and open conflict between nobles and people keep a free state alive and guard it against corruption.",
   "summary": "Republic theory of Machiavelli's Discourses (1513–1519): Roman models, mixed government, citizen militia, and civic virtù against fortune and corruption.",
@@ -23011,6 +23131,13 @@
     "type": "descent",
     "src": "https://grokipedia.com/page/Niccolò_Machiavelli",
     "note": "Machiavelli had a humanist education and served the chancery from 1498 to 1512. Grokipedia says he broke from humanism and contrasts him with Bruni; Pocock sees continuity."
+   },
+   "anacyclosis": {
+    "status": "documented",
+    "type": "documented reading",
+    "strength": "strong",
+    "src": "https://www.tandfonline.com/doi/full/10.1080/00751634.2015.1132604",
+    "note": "Discourses I.2 paraphrases Polybius VI without naming him. Hexter (1956) proposed that Machiavelli knew Book VI through Janus Lascaris's Latin translation; Monfasani (2016) argues from its wording that he read it after joining the Rucellai circle in 1515. Sasso and Garin disputed the late route."
    }
   },
   "parent_note": "Guicciardini is listed as a Florentine contemporary in the same debate; Pocock is its historian, not a parent."
@@ -25771,7 +25898,7 @@
     "note": "He began in 1932 researching 'medieval Islamic philosophy in Paris' and read Al-Farabi as veiling 'critiques of prophetic authority under apparent deference'."
    }
   },
-  "parent_note": "Strauss read Nietzsche and Heidegger as the 'third wave' of modernity culminating in nihilism, and his engagement with Heidegger was 'adversarial'; foils, not parents, so no edges. Maimonides has no node."
+  "parent_note": "Nietzsche and Heidegger are foils and get no edges. Strauss's 1961 essay 'Relativism' attacked a passage of Berlin's 1958 lecture as 'a characteristic document' of liberalism's crisis; that reaction against value_pluralism cannot be an edge, because value_pluralism (1958) postdates this node (1949). Maimonides has no node."
  },
  {
   "id": "jacksonian_democracy",
@@ -31134,7 +31261,7 @@
     "note": "Draws on Vico and Herder; Herder 'anticipated value pluralism' with each people's incommensurable goods."
    }
   },
-  "parent_note": "Vico is not a node. It differs from relativism by holding that the plural values are objective (Grokipedia, Value pluralism).",
+  "parent_note": "Vico is not a node. It differs from relativism by holding that the plural values are objective (Grokipedia, Value pluralism). Strauss's 1961 essay 'Relativism' attacked a passage of Berlin's 1958 lecture as 'a characteristic document' of liberalism's crisis; the polemic is recorded on straussianism. No source ties this node to neoconservatism.",
   "ratings": {
    "platonism": -2,
    "aristotelianism": 0,
@@ -31238,6 +31365,13 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "_LIxoD9x4KI",
+    "title": "Who Rules the Heartland Rules the World",
+    "short": true
+   }
+  ],
   "edge_notes": {
    "darwinian_selection": {
     "status": "documented",
@@ -31949,6 +32083,13 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "8cg77_Yw1VE",
+    "title": "Moscow, Third Rome: The 500-Year Idea Still Shaping Russia",
+    "short": true
+   }
+  ],
   "edge_notes": {
    "eastern_orthodoxy": {
     "status": "documented",
@@ -39089,7 +39230,6 @@
   ],
   "aliases": [
    "Mixed constitution",
-   "Anacyclosis",
    "Checks and balances (classical)"
   ],
   "thrives_in": {
@@ -39580,6 +39720,13 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "fDtn6ciSSUw",
+    "title": "The Road to Canossa (1077): When an Emperor Knelt in the Snow",
+    "short": true
+   }
+  ],
   "edge_notes": {
    "roman_catholicism": {
     "status": "documented",
@@ -39721,7 +39868,7 @@
     "note": "Grokipedia: it 'challenged the emerging doctrine of papal monarchy'; Dictatus papae is called that monarchy's 'foundational manifesto' (Grokipedia, Dictatus papae)."
    }
   },
-  "parent_note": "Two sourced parents. Ockham and Marsilius are named as thinkers; a nominalism edge is not drawn. Gallicanism is a held lead.",
+  "parent_note": "Two sourced parents. Ockham and Marsilius are named as thinkers; a nominalism edge is not drawn.",
   "ratings": {
    "platonism": 0,
    "aristotelianism": 1,
@@ -39794,10 +39941,11 @@
   "parents": [
    "gregorian_reform",
    "tridentine_catholicism",
-   "conciliarism"
+   "conciliarism",
+   "gallicanism"
   ],
   "plain": "The 19th-century Catholic movement to strengthen the pope's direct authority over the whole Church. In 1870 it won the teaching that the pope cannot err when he formally defines a doctrine.",
-  "summary": "'Beyond the mountains': Rome-centred Catholicism against national churches and councils. Vatican I's Pastor aeternus (1870) defined the pope's supreme jurisdiction and ex cathedra infallibility.",
+  "summary": "'Beyond the mountains': Rome-centered Catholicism against national churches and councils. Vatican I's Pastor aeternus (1870) defined the pope's supreme jurisdiction and ex cathedra infallibility.",
   "stories": [],
   "sources": [
    "https://grokipedia.com/page/Ultramontanism",
@@ -39860,9 +40008,16 @@
     "strength": "strong",
     "src": "https://grokipedia.com/page/Ultramontanism",
     "note": "Grokipedia: ultramontanism stands 'against Gallican or conciliarist dilutions of Roman oversight'; Vatican I affirmed papal primacy (Grokipedia, Conciliarism)."
+   },
+   "gallicanism": {
+    "status": "documented",
+    "type": "reaction",
+    "strength": "strong",
+    "src": "https://grokipedia.com/page/Ultramontanism",
+    "note": "Grokipedia: ultramontanism 'emerged as a counter to Gallicanism'. The map dates it by the 1870 definition of Vatican I, so the arrow runs forward from Gallicanism."
    }
   },
-  "parent_note": "Three sourced parents. Catholic integralism (Syllabus of Errors, 1864) is a near relative; no edge drawn. Gallicanism and Febronianism are held leads.",
+  "parent_note": "Four sourced parents. Catholic integralism (Syllabus of Errors, 1864) is a near relative; no edge drawn. Febronianism is a held lead.",
   "ratings": {
    "platonism": 0,
    "aristotelianism": 0,
@@ -40552,6 +40707,13 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "QjpGahoiwwg",
+    "title": "Sea Power: The Book That Sparked a Naval Arms Race",
+    "short": true
+   }
+  ],
   "edge_notes": {},
   "parent_note": "Grokipedia says Mahan drew on naval history and the strategist Jomini, who is not a node, so it has no parent here. A link from freedom_of_the_seas or mare_clausum would be resemblance only and is held.",
   "ratings": {
@@ -41076,5 +41238,610 @@
    "abstraction": "A body of concrete treaty rules and army manuals, not a general theory of war.",
    "hierarchy": "Works through sovereign states and their militaries while shielding the weakest in war: the wounded, prisoners and civilians."
   }
+ },
+ {
+  "id": "gallicanism",
+  "name": "Gallicanism",
+  "root": false,
+  "root_axis": null,
+  "year": 1438,
+  "year_approx": false,
+  "origin_src": "https://grokipedia.com/page/Gallicanism",
+  "origin_note": "Grokipedia: Charles VII issued the Pragmatic Sanction of Bourges on July 7, 1438, after a national synod. Its 23 articles put general councils over the pope and cut annates paid to Rome. Pithou's Libertés (1594) and the 1682 Four Articles codified the doctrine later.",
+  "place": "Bourges",
+  "lat": 47.08,
+  "lon": 2.4,
+  "thinkers": [
+   "Charles VII",
+   "Pierre Pithou",
+   "Jacques-Bénigne Bossuet"
+  ],
+  "parents": [
+   "conciliarism"
+  ],
+  "plain": "The French view that the pope's power is limited by general councils and by the customs of the French Church, and that the king, not Rome, controls Church appointments and revenues in France.",
+  "summary": "French limits on papal power, from Bourges (1438) to Pithou's Libertés (1594) and the 1682 Four Articles: councils outrank popes, kings owe Rome nothing in temporal affairs, French customs bind.",
+  "ratings": {
+   "platonism": 0,
+   "aristotelianism": 0,
+   "stoicism": 0,
+   "christianity": 5,
+   "gnosticism": 0,
+   "hermeticism": 0,
+   "enlightenment_liberalism": 0,
+   "marxism": 0,
+   "darwinism": 0,
+   "nietzsche": 0,
+   "critical_theory": 0,
+   "confucianism": 0,
+   "daoism": 0,
+   "buddhism": 0,
+   "vedanta": 0,
+   "islam": 0,
+   "judaism": 0,
+   "romanticism": 0,
+   "nationalism": 0,
+   "humor": 0,
+   "irony": 0,
+   "abstraction": 0,
+   "hierarchy": 2
+  },
+  "rationale": {
+   "platonism": "No clear debt to, or quarrel with, Platonism.",
+   "aristotelianism": "No clear debt to, or quarrel with, Aristotelianism.",
+   "stoicism": "No clear debt to, or quarrel with, Stoicism.",
+   "christianity": "A view of how the French Church is governed, argued from councils and canon law (Grokipedia).",
+   "gnosticism": "No clear debt to, or quarrel with, Gnosticism.",
+   "hermeticism": "No clear debt to, or quarrel with, Hermeticism.",
+   "enlightenment_liberalism": "Comes before Enlightenment liberalism existed, so it cannot descend from it.",
+   "marxism": "Comes before Marxism existed, so it cannot descend from it.",
+   "darwinism": "Comes before Darwinism existed, so it cannot descend from it.",
+   "nietzsche": "Comes before Nietzsche existed, so it cannot descend from it.",
+   "critical_theory": "Comes before Critical theory existed, so it cannot descend from it.",
+   "confucianism": "No clear debt to, or quarrel with, Confucianism.",
+   "daoism": "No clear debt to, or quarrel with, Daoism.",
+   "buddhism": "No clear debt to, or quarrel with, Buddhism.",
+   "vedanta": "No clear debt to, or quarrel with, Vedanta.",
+   "islam": "No clear debt to, or quarrel with, Islam.",
+   "judaism": "No clear debt to, or quarrel with, Judaism.",
+   "romanticism": "Comes before Romanticism existed, so it cannot descend from it.",
+   "nationalism": "Comes before Nationalism existed, so it cannot descend from it.",
+   "humor": "Dry legal and theological register.",
+   "irony": "Makes its case directly, without ironic distance.",
+   "abstraction": "About concrete customs: royal placet, benefices and who publishes papal bulls (Grokipedia).",
+   "hierarchy": "Keeps pope, bishops and king, but caps the pope under councils and French custom (Grokipedia)."
+  },
+  "stories": [],
+  "sources": [
+   "https://grokipedia.com/page/Gallicanism",
+   "https://grokipedia.com/page/Conciliarism",
+   "https://grokipedia.com/page/Ultramontanism",
+   "https://grokipedia.com/page/Council_of_Basel",
+   "https://grokipedia.com/page/Jacques-Bénigne_Bossuet"
+  ],
+  "domain": [
+   "religion",
+   "politics"
+  ],
+  "aliases": [
+   "Gallican liberties",
+   "Pragmatic Sanction of Bourges",
+   "Four Gallican Articles",
+   "Declaration of the Clergy of France"
+  ],
+  "thrives_in": {
+   "historical": true,
+   "places": [
+    {
+     "place": "Bourges",
+     "period": "1438",
+     "src": "https://grokipedia.com/page/Gallicanism",
+     "note": "A national synod met in May 1438; Charles VII issued the Pragmatic Sanction on July 7 (Grokipedia)."
+    },
+    {
+     "place": "Paris",
+     "period": "1681-1682",
+     "src": "https://grokipedia.com/page/Gallicanism",
+     "note": "The Assembly of the French Clergy adopted the Four Articles on March 19, 1682 (Grokipedia)."
+    },
+    {
+     "place": "French parlements",
+     "period": "16th-18th centuries",
+     "src": "https://grokipedia.com/page/Gallicanism",
+     "note": "Parlements required royal placet before papal bulls took force in France (Grokipedia)."
+    }
+   ]
+  },
+  "edge_notes": {
+   "conciliarism": {
+    "status": "documented",
+    "type": "descent",
+    "strength": "strong",
+    "src": "https://grokipedia.com/page/Gallicanism",
+    "note": "Grokipedia: Gallicanism 'evolved through events like the Council of Constance (1414–1418) and the Pragmatic Sanction of Bourges (1438)'; the 1682 Article 2 reaffirms Constance's decrees."
+   }
+  },
+  "parent_note": "Conciliarism is the one drawn parent. Royal Gallicanism has older roots (Philip IV against Boniface VIII) with no node. Absolute_sovereignty (1576) and divine_right_of_kings (1598) postdate 1438, so they cannot be parents. Ultramontanism (1870) is a child edge."
+ },
+ {
+  "id": "power_transition_theory",
+  "name": "Power transition theory",
+  "root": false,
+  "root_axis": null,
+  "year": 1958,
+  "year_approx": false,
+  "origin_src": "https://grokipedia.com/page/Power_transition_theory",
+  "origin_note": "Grokipedia: A. F. K. Organski formulated the theory in his 1958 textbook World Politics. Open Library and the Internet Archive record that edition as Knopf, New York. The system is a hierarchy under a dominant power; war risk peaks when a dissatisfied challenger nears parity.",
+  "place": "New York",
+  "lat": 40.71,
+  "lon": -74.01,
+  "thinkers": [
+   "A. F. K. Organski",
+   "Jacek Kugler"
+  ],
+  "parents": [
+   "balance_of_power"
+  ],
+  "plain": "The theory that world order is a ladder with one dominant power, and that big wars come when a fast-growing challenger unhappy with the rules catches up to the leader.",
+  "summary": "Organski's World Politics (1958): peace rests on preponderance, not balance. War risk peaks when a dissatisfied rising power nears parity with the dominant one. Organski and Kugler tested it in 1980.",
+  "ratings": {
+   "platonism": 0,
+   "aristotelianism": 0,
+   "stoicism": 0,
+   "christianity": 0,
+   "gnosticism": 0,
+   "hermeticism": 0,
+   "enlightenment_liberalism": 0,
+   "marxism": 0,
+   "darwinism": 0,
+   "nietzsche": 0,
+   "critical_theory": 0,
+   "confucianism": 0,
+   "daoism": 0,
+   "buddhism": 0,
+   "vedanta": 0,
+   "islam": 0,
+   "judaism": 0,
+   "romanticism": 0,
+   "nationalism": 0,
+   "humor": 0,
+   "irony": 0,
+   "abstraction": -2,
+   "hierarchy": 3
+  },
+  "rationale": {
+   "platonism": "No clear debt to, or quarrel with, Platonism.",
+   "aristotelianism": "No clear debt to, or quarrel with, Aristotelianism.",
+   "stoicism": "No clear debt to, or quarrel with, Stoicism.",
+   "christianity": "No clear debt to, or quarrel with, Christianity.",
+   "gnosticism": "No clear debt to, or quarrel with, Gnosticism.",
+   "hermeticism": "No clear debt to, or quarrel with, Hermeticism.",
+   "enlightenment_liberalism": "No clear debt to, or quarrel with, Enlightenment liberalism.",
+   "marxism": "No clear debt to, or quarrel with, Marxism.",
+   "darwinism": "No clear debt to, or quarrel with, Darwinism.",
+   "nietzsche": "No clear debt to, or quarrel with, Nietzsche.",
+   "critical_theory": "No clear debt to, or quarrel with, Critical theory.",
+   "confucianism": "No clear debt to, or quarrel with, Confucianism.",
+   "daoism": "No clear debt to, or quarrel with, Daoism.",
+   "buddhism": "No clear debt to, or quarrel with, Buddhism.",
+   "vedanta": "No clear debt to, or quarrel with, Vedanta.",
+   "islam": "No clear debt to, or quarrel with, Islam.",
+   "judaism": "No clear debt to, or quarrel with, Judaism.",
+   "romanticism": "No clear debt to, or quarrel with, Romanticism.",
+   "nationalism": "No clear debt to, or quarrel with, Nationalism.",
+   "humor": "Dry, empirical register.",
+   "irony": "Makes its case directly, without ironic distance.",
+   "abstraction": "Builds power from population and industrial output; 'satisfaction' with the order is the one perceptual variable (Grokipedia).",
+   "hierarchy": "Treats the international system as a pyramid led by a dominant power whose rules keep the peace (Grokipedia)."
+  },
+  "stories": [],
+  "sources": [
+   "https://grokipedia.com/page/Power_transition_theory",
+   "https://grokipedia.com/page/Realism_(international_relations)",
+   "https://grokipedia.com/page/Balance_of_power_(international_relations)"
+  ],
+  "domain": [
+   "politics"
+  ],
+  "aliases": [
+   "Power-transition theory",
+   "PTT",
+   "power transition"
+  ],
+  "thrives_in": {
+   "historical": false,
+   "places": [
+    {
+     "place": "US-China policy debate (2010s-2020s)",
+     "src": "https://grokipedia.com/page/Power_transition_theory",
+     "note": "Grokipedia calls the US-China pair a 'prototypical case' of a rising challenger nearing parity."
+    },
+    {
+     "place": "Regional hierarchies",
+     "period": "mid-1990s-",
+     "src": "https://grokipedia.com/page/Power_transition_theory",
+     "note": "Douglas Lemke extended the model to regional hierarchies in the mid-1990s (Grokipedia)."
+    }
+   ]
+  },
+  "edge_notes": {
+   "balance_of_power": {
+    "status": "documented",
+    "type": "reaction",
+    "strength": "moderate",
+    "src": "https://grokipedia.com/page/Power_transition_theory",
+    "note": "Grokipedia: the theory 'fundamentally challenges the core premise of balance-of-power realism'. Organski and Kugler (1980): 'Under balance of power, relative power equilibrium insures the peace.'"
+   }
+  },
+  "parent_note": "Parent is balance_of_power (reaction), not political_realism: specialists split on whether the theory sits inside realism, and anarchy as the rejected premise is 1979 vocabulary. No child edge to thucydides_trap: Allison's 2012 and 2015 texts do not cite Organski (Nov 15 memo)."
+ },
+ {
+  "id": "yoshida_doctrine",
+  "name": "Yoshida Doctrine",
+  "root": false,
+  "root_axis": null,
+  "year": 1951,
+  "year_approx": true,
+  "origin_src": "https://grokipedia.com/page/Yoshida_Doctrine",
+  "origin_note": "Policy held by Prime Minister Shigeru Yoshida in 1951: the US-Japan Security Treaty and the San Francisco Peace Treaty, both signed September 8, 1951, with light rearmament and the economy first (Grokipedia). The label is retrospective: Nishihara coined it in 1977-78; Kosaka's 1964 essay did not use it.",
+  "place": "Tokyo",
+  "lat": 35.68,
+  "lon": 139.69,
+  "thinkers": [
+   "Shigeru Yoshida",
+   "Hayato Ikeda",
+   "Masataka Kosaka"
+  ],
+  "parents": [
+   "containment"
+  ],
+  "plain": "Postwar Japan's strategy under Prime Minister Yoshida: rely on the United States for defense, keep Japan's own forces small, and put the savings into economic growth.",
+  "summary": "The 1951 San Francisco treaties tied Japan's security to the US while Yoshida kept rearmament light and the economy first. Scholars named it the Yoshida Doctrine only in the late 1970s.",
+  "ratings": {
+   "platonism": 0,
+   "aristotelianism": 0,
+   "stoicism": 0,
+   "christianity": 0,
+   "gnosticism": 0,
+   "hermeticism": 0,
+   "enlightenment_liberalism": 1,
+   "marxism": -2,
+   "darwinism": 0,
+   "nietzsche": 0,
+   "critical_theory": 0,
+   "confucianism": 0,
+   "daoism": 0,
+   "buddhism": 0,
+   "vedanta": 0,
+   "islam": 0,
+   "judaism": 0,
+   "romanticism": 0,
+   "nationalism": -1,
+   "humor": 0,
+   "irony": 0,
+   "abstraction": -2,
+   "hierarchy": 2
+  },
+  "rationale": {
+   "platonism": "No clear debt to, or quarrel with, Platonism.",
+   "aristotelianism": "No clear debt to, or quarrel with, Aristotelianism.",
+   "stoicism": "No clear debt to, or quarrel with, Stoicism.",
+   "christianity": "No clear debt to, or quarrel with, Christianity.",
+   "gnosticism": "No clear debt to, or quarrel with, Gnosticism.",
+   "hermeticism": "No clear debt to, or quarrel with, Hermeticism.",
+   "enlightenment_liberalism": "A faint echo: worked inside the 1947 democratic constitution and an open trading order (Grokipedia).",
+   "marxism": "Aimed to keep Japan in the anti-communist camp; Yoshida resisted leftist influence (Grokipedia).",
+   "darwinism": "No clear debt to, or quarrel with, Darwinism.",
+   "nietzsche": "No clear debt to, or quarrel with, Nietzsche.",
+   "critical_theory": "No clear debt to, or quarrel with, Critical theory.",
+   "confucianism": "No clear debt to, or quarrel with, Confucianism.",
+   "daoism": "No clear debt to, or quarrel with, Daoism.",
+   "buddhism": "No clear debt to, or quarrel with, Buddhism.",
+   "vedanta": "No clear debt to, or quarrel with, Vedanta.",
+   "islam": "No clear debt to, or quarrel with, Islam.",
+   "judaism": "No clear debt to, or quarrel with, Judaism.",
+   "romanticism": "No clear debt to, or quarrel with, Romanticism.",
+   "nationalism": "Mild tension: put the economy ahead of nationalist calls to rearm and revise Article 9 (Grokipedia).",
+   "humor": "Dry strategic register.",
+   "irony": "Makes its case directly, without ironic distance.",
+   "abstraction": "Put economic reconstruction ahead of ideals and prestige (Grokipedia).",
+   "hierarchy": "Accepted a junior place under US leadership in return for protection (Grokipedia)."
+  },
+  "stories": [],
+  "sources": [
+   "https://grokipedia.com/page/Yoshida_Doctrine",
+   "https://grokipedia.com/page/Shigeru_Yoshida",
+   "https://grokipedia.com/page/Treaty_of_San_Francisco",
+   "https://grokipedia.com/page/Liberal_Democratic_Party_(Japan)"
+  ],
+  "domain": [
+   "politics"
+  ],
+  "aliases": [
+   "Yoshida Line",
+   "Yoshida school",
+   "Yoshida strategy"
+  ],
+  "thrives_in": {
+   "historical": true,
+   "places": [
+    {
+     "place": "San Francisco",
+     "period": "September 1951",
+     "src": "https://grokipedia.com/page/Treaty_of_San_Francisco",
+     "note": "Yoshida signed for Japan on September 8, 1951, at the War Memorial Opera House (Grokipedia)."
+    },
+    {
+     "place": "LDP mainstream",
+     "period": "1955-1990s",
+     "src": "https://grokipedia.com/page/Liberal_Democratic_Party_(Japan)",
+     "note": "Moderates favored economic priority 'as in the Yoshida Doctrine's emphasis on light armament' (Grokipedia)."
+    }
+   ]
+  },
+  "edge_notes": {
+   "containment": {
+    "status": "documented",
+    "type": "context",
+    "strength": "moderate",
+    "src": "https://grokipedia.com/page/Yoshida_Doctrine",
+    "note": "Grokipedia: after the Korean War began, 'U.S. authorities pressed for Japanese rearmament to bolster the regional containment effort', but 'Yoshida resisted full-scale military expansion'. Context, not descent."
+   }
+  },
+  "parent_note": "One context parent. Political realism is not drawn: Soeya reads the doctrine as Japan's political realism, but that reading dates from the late 1970s on. The year is approximate: Hoshiro dates the settled policy to the Ikeda-Sato years. Meiji-style adaptation (Pyle) is a held lead."
+ },
+ {
+  "id": "anacyclosis",
+  "name": "Anacyclosis (cycle of constitutions)",
+  "root": false,
+  "root_axis": null,
+  "year": -150,
+  "year_approx": true,
+  "place": "Rome",
+  "lat": 41.89,
+  "lon": 12.49,
+  "origin_src": "https://grokipedia.com/page/Anacyclosis",
+  "origin_note": "Polybius set out the cycle in Histories Book VI, written in Rome while he was one of about 1,000 Achaean hostages (167 to about 150 BCE). Walbank held that nothing in Book VI need postdate about 150 BCE (Grokipedia). Year c. -150 marks that formulation; Polybius credits Plato and other philosophers with fuller versions (6.5.1).",
+  "thinkers": [
+   "Polybius",
+   "Cicero",
+   "Niccolò Machiavelli"
+  ],
+  "parents": [
+   "mixed_government"
+  ],
+  "plain": "Polybius's idea that governments run in a loop: kingship sours into tyranny, aristocracy into oligarchy, democracy into mob rule, and a new strongman follows. A mixed constitution slows the wheel.",
+  "summary": "Polybius, Histories VI (c. 150 BCE): six regimes turn by nature from kingship to mob rule and back; Rome's mixed constitution slows the cycle. Machiavelli restated it in Discourses I.2.",
+  "ratings": {
+   "platonism": 2,
+   "aristotelianism": 2,
+   "stoicism": 0,
+   "christianity": 0,
+   "gnosticism": 0,
+   "hermeticism": 0,
+   "enlightenment_liberalism": 0,
+   "marxism": 0,
+   "darwinism": 0,
+   "nietzsche": 0,
+   "critical_theory": 0,
+   "confucianism": 0,
+   "daoism": 0,
+   "buddhism": 0,
+   "vedanta": 0,
+   "islam": 0,
+   "judaism": 0,
+   "romanticism": 0,
+   "nationalism": 0,
+   "humor": 0,
+   "irony": 0,
+   "abstraction": -1,
+   "hierarchy": 1
+  },
+  "rationale": {
+   "platonism": "Polybius says Plato and other philosophers set out the theory at greater length (Histories 6.5.1).",
+   "aristotelianism": "Uses the six-regime scheme and the mixed constitution of the Peripatetic tradition (Grokipedia, Anacyclosis).",
+   "stoicism": "No documented debt to Stoicism.",
+   "christianity": "Comes before Christianity existed, so it cannot descend from it.",
+   "gnosticism": "Comes before Gnosticism existed, so it cannot descend from it.",
+   "hermeticism": "No documented relation.",
+   "enlightenment_liberalism": "Comes before Enlightenment liberalism existed, so it cannot descend from it.",
+   "marxism": "Comes before Marxism existed, so it cannot descend from it.",
+   "darwinism": "Comes before Darwinism existed, so it cannot descend from it.",
+   "nietzsche": "Comes before Nietzsche existed, so it cannot descend from it.",
+   "critical_theory": "Comes before critical theory existed, so it cannot descend from it.",
+   "confucianism": "No documented relation.",
+   "daoism": "No documented relation.",
+   "buddhism": "No documented relation.",
+   "vedanta": "No documented relation.",
+   "islam": "Comes before Islam existed, so it cannot descend from it.",
+   "judaism": "No documented relation.",
+   "romanticism": "Comes before Romanticism existed, so it cannot descend from it.",
+   "nationalism": "Comes before nationalism existed, so it cannot descend from it.",
+   "humor": "Not expressed through jokes or play.",
+   "irony": "States its case directly.",
+   "abstraction": "A schematic law of nature, but offered as a short summary for practical readers and applied to Rome.",
+   "hierarchy": "Treats rule by one, few and many as natural forms; the mixed constitution keeps each in its place."
+  },
+  "stories": [],
+  "sources": [
+   "https://grokipedia.com/page/Anacyclosis",
+   "https://grokipedia.com/page/Polybius",
+   "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6*.html",
+   "https://www.tandfonline.com/doi/full/10.1080/00751634.2015.1132604"
+  ],
+  "domain": [
+   "politics",
+   "philosophy"
+  ],
+  "aliases": [
+   "Cycle of constitutions"
+  ],
+  "thrives_in": {
+   "historical": true,
+   "places": [
+    {
+     "place": "Roman Republic",
+     "src": "https://grokipedia.com/page/Anacyclosis",
+     "note": "Polybius applied the cycle to Rome's growth and forecast its decay (Grokipedia).",
+     "period": "c. 150 BCE"
+    },
+    {
+     "place": "Florence",
+     "src": "https://grokipedia.com/page/Anacyclosis",
+     "note": "Machiavelli restated the six forms in Discourses I.2 without naming Polybius; Janus Lascaris made the first Latin version of Histories VI (Grokipedia).",
+     "period": "1515–1519"
+    }
+   ]
+  },
+  "videos": [
+   {
+    "id": "PRjqGZkKWhs",
+    "title": "Anacyclosis: Polybius and the Wheel That Turns Every Regime",
+    "short": true
+   }
+  ],
+  "edge_notes": {
+   "mixed_government": {
+    "status": "documented",
+    "type": "influence",
+    "strength": "moderate",
+    "src": "https://grokipedia.com/page/Anacyclosis",
+    "note": "Polybius offers the mixed constitution of Sparta and Rome as the stabilizer of the cycle (Histories 6.10). Grokipedia lists Plato and Aristotle as earlier writers; direct reading of Aristotle's Politics is not shown."
+   }
+  },
+  "parent_note": "Polybius credits Plato (6.5.1), and Republic VIII is the nearest ancestor, but the map has no node for Plato's political theory; platonic_forms would be a loose fit."
+ },
+ {
+  "id": "elite_theory",
+  "name": "Elite theory (Italian school)",
+  "root": false,
+  "root_axis": null,
+  "year": 1884,
+  "year_approx": false,
+  "place": "Palermo",
+  "lat": 38.12,
+  "lon": 13.36,
+  "origin_src": "https://grokipedia.com/page/Gaetano_Mosca",
+  "origin_note": "Mosca's Sulla teorica dei governi e sul governo parlamentare, printed in Palermo late in 1883 and issued by Loescher in Turin in 1884 (Treccani; Grokipedia), first stated rule by an organized minority. Elementi di scienza politica (Turin, 1896) systematized it; Pareto (1902–1916) and Michels (1911) extended it. Year 1884 marks the Loescher issue (printed in Palermo late in 1883).",
+  "thinkers": [
+   "Gaetano Mosca",
+   "Vilfredo Pareto",
+   "Robert Michels"
+  ],
+  "parents": [
+   "mixed_government",
+   "utopian_socialism"
+  ],
+  "plain": "The claim that every society, whatever its constitution, is run by an organized minority, and that elections and ideals change only how that minority is picked and justified.",
+  "summary": "Mosca (1884, 1896), Pareto (1902–1916) and Michels (1911): an organized minority always rules, political formulas justify it, elites circulate, and even democratic parties harden into oligarchy.",
+  "ratings": {
+   "platonism": 0,
+   "aristotelianism": 1,
+   "stoicism": 0,
+   "christianity": 0,
+   "gnosticism": 0,
+   "hermeticism": 0,
+   "enlightenment_liberalism": -3,
+   "marxism": -4,
+   "darwinism": 0,
+   "nietzsche": 0,
+   "critical_theory": 0,
+   "confucianism": 0,
+   "daoism": 0,
+   "buddhism": 0,
+   "vedanta": 0,
+   "islam": 0,
+   "judaism": 0,
+   "romanticism": 0,
+   "nationalism": 0,
+   "humor": 0,
+   "irony": 0,
+   "abstraction": -3,
+   "hierarchy": 4
+  },
+  "rationale": {
+   "platonism": "No documented debt to Platonism.",
+   "aristotelianism": "Mosca defended mixed government and a balance of social forces, an old Aristotelian theme (Grokipedia, Gaetano Mosca).",
+   "stoicism": "No documented relation.",
+   "christianity": "Treats religious claims to rule as one political formula among others.",
+   "gnosticism": "No documented relation.",
+   "hermeticism": "No documented relation.",
+   "enlightenment_liberalism": "Calls popular sovereignty a political formula; Mosca kept liberal legal safeguards, Pareto rejected democratic claims outright.",
+   "marxism": "Denies that any revolution ends class rule; Pareto's Les systèmes socialistes (1902) and Michels's study of the SPD attacked socialist hopes.",
+   "darwinism": "No documented debt; Michels names Gumplowicz, a theorist of group struggle, only as Mosca's precursor.",
+   "nietzsche": "No documented relation.",
+   "critical_theory": "Comes before critical theory existed, so it cannot descend from it.",
+   "confucianism": "No documented relation.",
+   "daoism": "No documented relation.",
+   "buddhism": "No documented relation.",
+   "vedanta": "No documented relation.",
+   "islam": "No documented relation.",
+   "judaism": "No documented relation.",
+   "romanticism": "No documented relation.",
+   "nationalism": "Mosca opposed fascism; Pareto welcomed Mussolini; no common national program.",
+   "humor": "Not expressed through jokes or play.",
+   "irony": "Debunks political myths but argues in plain scholarly prose.",
+   "abstraction": "Built from historical and comparative cases and from Michels's study of party congresses.",
+   "hierarchy": "Holds minority rule to be universal and unavoidable, while differing on whether that is good."
+  },
+  "stories": [],
+  "sources": [
+   "https://grokipedia.com/page/Gaetano_Mosca",
+   "https://grokipedia.com/page/Vilfredo_Pareto",
+   "https://grokipedia.com/page/Robert_Michels",
+   "https://grokipedia.com/page/Elite_theory",
+   "https://www.treccani.it/enciclopedia/gaetano-mosca_%28Dizionario-Biografico%29/",
+   "https://www.luigieinaudi.it/doc/dove-si-discorre-di-pareto-di-mosca-ed-anche-di-de-viti/",
+   "https://archive.org/details/cu31924030491041",
+   "https://archive.org/details/TheMachiavellians"
+  ],
+  "domain": [
+   "politics"
+  ],
+  "aliases": [
+   "Italian school of elitism",
+   "Theory of the ruling class",
+   "Iron law of oligarchy"
+  ],
+  "thrives_in": {
+   "historical": false,
+   "places": [
+    {
+     "place": "Turin",
+     "src": "https://grokipedia.com/page/Gaetano_Mosca",
+     "note": "Mosca taught constitutional law at the University of Turin, and Michels later held a post there (Grokipedia, Gaetano Mosca; Robert Michels).",
+     "period": "1890s–1920s"
+    },
+    {
+     "place": "United States",
+     "src": "https://grokipedia.com/page/James_Burnham",
+     "note": "Burnham's The Machiavellians: Defenders of Freedom (New York, 1943) brought the Italian elite theorists to American readers (Grokipedia).",
+     "period": "1943–"
+    }
+   ]
+  },
+  "videos": [
+   {
+    "id": "JCZ_jEMUQQ8",
+    "title": "From the Wheel of Regimes to the Managerial State: Elite Theory and Regime Cycles"
+   }
+  ],
+  "edge_notes": {
+   "mixed_government": {
+    "status": "documented",
+    "type": "influence",
+    "strength": "moderate",
+    "src": "https://grokipedia.com/page/Gaetano_Mosca",
+    "note": "Grokipedia: Mosca's 1884 Teorica favored mixed governments with counterweights, and the 1923 Elementi treated parliamentary government as a practical mixed government."
+   },
+   "utopian_socialism": {
+    "status": "contested",
+    "type": "influence",
+    "strength": "weak",
+    "src": "https://archive.org/details/cu31924030491041",
+    "note": "Michels (Political Parties, 1911; English 1915) placed the progenitors of Mosca's and Pareto's theory among the earlier French socialists, the school of Saint-Simon. Mosca himself named Taine and Gumplowicz."
+   }
+  },
+  "parent_note": "Burnham's 1943 label Machiavellians is a later construction, so no edge to machiavellian_republicanism; Pareto's lions and foxes come from The Prince, which has no node. Pareto never granted Mosca priority (Einaudi), so the three are rivals in one school, not a chain."
  }
 ]
