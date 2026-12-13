@@ -6002,7 +6002,14 @@
      "note": "Named in the Grokipedia article “Legalism (Chinese philosophy)”."
     }
    ]
-  }
+  },
+  "videos": [
+   {
+    "id": "ey7gDKIBnMA",
+    "title": "How Qin Unified China in 221 BC",
+    "short": true
+   }
+  ]
  },
  {
   "id": "neo_confucianism",
@@ -33830,6 +33837,12 @@
     }
    ]
   },
+  "videos": [
+   {
+    "id": "f_rRWzv5cpE",
+    "title": "Wisdom, Resurrection, and Empire: Russian Religious and Cosmic Philosophy, 1523–1997"
+   }
+  ],
   "edge_notes": {
    "eastern_orthodoxy": {
     "status": "documented",
