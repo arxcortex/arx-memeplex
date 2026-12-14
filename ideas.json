@@ -22400,7 +22400,8 @@
   ],
   "parents": [
    "islam",
-   "islamic_modernism"
+   "islamic_modernism",
+   "wahhabism"
   ],
   "plain": "A Sunni movement that wants Islam practiced as the first Muslims practiced it. It reads the Quran and the Prophet's sayings literally and rejects later additions, such as honoring saints.",
   "summary": "Return to the salaf: strict monotheism, literal reading of Quran and hadith, no innovations; quietist, political and jihadi strands; spread by Saudi-funded schools.",
@@ -22503,6 +22504,13 @@
     "type": "influence",
     "src": "https://grokipedia.com/page/Salafi_movement",
     "note": "Rida began under Abduh's modernism, then moved toward stricter Salafi positions."
+   },
+   "wahhabism": {
+    "status": "documented",
+    "type": "influence",
+    "strength": "moderate",
+    "src": "https://grokipedia.com/page/Wahhabism",
+    "note": "In the 1920s Rashid Rida defended Wahhabism and integrated Wahhabi purism with Salafi reformism; scholars dispute whether the two are one tradition."
    }
   }
  },
@@ -41076,5 +41084,126 @@
    "abstraction": "A body of concrete treaty rules and army manuals, not a general theory of war.",
    "hierarchy": "Works through sovereign states and their militaries while shielding the weakest in war: the wounded, prisoners and civilians."
   }
+ },
+ {
+  "id": "wahhabism",
+  "name": "Wahhabism",
+  "root": false,
+  "year": 1744,
+  "year_approx": true,
+  "place": "Diriyah",
+  "lat": 24.75,
+  "lon": 46.57,
+  "origin_src": "https://grokipedia.com/page/Wahhabism",
+  "origin_note": "Grokipedia: in 1744 Muhammad ibn Abd al-Wahhab allied with Muhammad ibn Saud, ruler of Diriyah, founding the First Saudi State. Some accounts date the pact to 1745, so the year is approximate. The reform's preaching began in the early 1740s.",
+  "thinkers": [
+   "Muhammad ibn Abd al-Wahhab",
+   "Abdullah bin Muhammad ibn Abd al-Wahhab",
+   "Abd al-Aziz ibn Baz"
+  ],
+  "parents": [
+   "islam"
+  ],
+  "plain": "A strict Sunni reform begun in 18th-century central Arabia: worship belongs to God alone, and praying at saints' tombs is idolatry. Its pact with the Saudi rulers made it the Saudi state creed.",
+  "summary": "Ibn Abd al-Wahhab's Najdi reform: tawhid alone, no saint cults or innovations; joined to Saudi rule by the 1744 Diriyah pact and carried by his descendants, the Al ash-Sheikh.",
+  "ratings": {
+   "platonism": 0,
+   "aristotelianism": 0,
+   "stoicism": 0,
+   "christianity": -1,
+   "gnosticism": 0,
+   "hermeticism": 0,
+   "enlightenment_liberalism": -3,
+   "marxism": 0,
+   "darwinism": 0,
+   "nietzsche": 0,
+   "critical_theory": 0,
+   "confucianism": 0,
+   "daoism": 0,
+   "buddhism": 0,
+   "vedanta": 0,
+   "islam": 4,
+   "judaism": -1,
+   "romanticism": 0,
+   "nationalism": -2,
+   "humor": 0,
+   "irony": 0,
+   "abstraction": 2,
+   "hierarchy": 3
+  },
+  "rationale": {
+   "platonism": "No real link to Platonism.",
+   "aristotelianism": "No real link to Aristotelianism.",
+   "stoicism": "No real link to Stoicism.",
+   "christianity": "Stance: Kitab al-Tawhid faults Christians for making their prophet's grave a place of worship.",
+   "gnosticism": "No real link to Gnosticism.",
+   "hermeticism": "No real link to Hermeticism.",
+   "enlightenment_liberalism": "Repudiates popular sovereignty in democracy; the state's legitimacy derives from sharia compliance (Grokipedia, Wahhabism).",
+   "marxism": "No recorded relation to Marxism.",
+   "darwinism": "No real link to Darwinism.",
+   "nietzsche": "No real link to Nietzsche.",
+   "critical_theory": "Comes before Critical theory existed, so it cannot descend from it.",
+   "confucianism": "No real link to Confucianism.",
+   "daoism": "No real link to Daoism.",
+   "buddhism": "No real link to Buddhism.",
+   "vedanta": "No real link to Vedanta.",
+   "islam": "A reform movement within Sunni Islam built on tawhid, the oneness of God (Grokipedia, Wahhabism).",
+   "judaism": "Stance: Kitab al-Tawhid faults Jews, like Christians, for turning prophets' graves into places of worship.",
+   "romanticism": "No real link to Romanticism.",
+   "nationalism": "Grand Mufti Ibn Baz condemned territorial and ethnic nationalism as ranking land or kin above the Muslim community (Grokipedia).",
+   "humor": "Not expressed through jokes or play.",
+   "irony": "Makes its case directly, without ironic distance.",
+   "abstraction": "Makes God's oneness and revealed scripture the measure of worship, above custom and reasoning (Grokipedia, Wahhabism).",
+   "hierarchy": "Splits rule between the emir in politics and war and the scholars in doctrine, under God's law (Grokipedia, Wahhabism)."
+  },
+  "stories": [],
+  "sources": [
+   "https://grokipedia.com/page/Wahhabism",
+   "https://grokipedia.com/page/Muhammad_ibn_Abd_al-Wahhab",
+   "https://grokipedia.com/page/Diriyah",
+   "https://grokipedia.com/page/Hanbali_school",
+   "https://grokipedia.com/page/Ibn_Taymiyya",
+   "https://grokipedia.com/page/Ibn_Qayyim_al-Jawziyya",
+   "https://grokipedia.com/page/Salafi_movement"
+  ],
+  "domain": [
+   "religion",
+   "politics"
+  ],
+  "thrives_in": {
+   "historical": false,
+   "places": [
+    {
+     "place": "Saudi Arabia",
+     "src": "https://grokipedia.com/page/Wahhabism",
+     "note": "The 1744 pact made it the realm's dominant doctrine; Grokipedia says it remains the kingdom's official religious orientation."
+    },
+    {
+     "place": "Najd",
+     "period": "1744-1818",
+     "src": "https://grokipedia.com/page/Diriyah",
+     "note": "Diriyah served as capital of the First Saudi State, and the alliance unified central Najd by conquest."
+    }
+   ]
+  },
+  "aliases": [
+   "Wahhabi movement",
+   "Muwahhidun",
+   "al-Wahhabiyya"
+  ],
+  "naming_note": "Followers prefer Muwahhidun (unitarians); Wahhabism began as a label used by opponents.",
+  "naming_note_src": [
+   "https://grokipedia.com/page/Wahhabism"
+  ],
+  "edge_notes": {
+   "islam": {
+    "status": "direct",
+    "type": "reform",
+    "strength": "strong",
+    "src": "https://grokipedia.com/page/Wahhabism",
+    "note": "Grokipedia calls it a strict reformist movement within Sunni Islam, seeking to restore what its founder viewed as authentic Islamic practice."
+   }
+  },
+  "parent_note": "One sourced parent. Formed within the Hanbali school, drew on Ibn Taymiyya and Ibn Qayyim, and studied under al-Sindi; none is a node yet. Salafism (1898) is later and cannot be a parent."
  }
 ]
