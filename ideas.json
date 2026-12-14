@@ -9203,7 +9203,8 @@
   ],
   "parents": [
    "enlightenment_liberalism",
-   "epicureanism"
+   "epicureanism",
+   "classical_criminology"
   ],
   "plain": "Utilitarians say the right act is the one that makes the most happiness and the least suffering for everyone affected. Bentham even tried to measure pleasure and pain.",
   "summary": "Bentham and Mill's ethics: the right act is whatever produces the most happiness and least suffering for everyone affected.",
@@ -9285,6 +9286,15 @@
      "note": "Named in the Grokipedia article “Utilitarianism”."
     }
    ]
+  },
+  "edge_notes": {
+   "classical_criminology": {
+    "status": "documented",
+    "type": "influence",
+    "strength": "strong",
+    "src": "https://plato.stanford.edu/entries/bentham/",
+    "note": "In 1769 Bentham 'discovered the utility principle and related ideas in the writings of Hume, Helvétius and Beccaria' (SEP, Bentham); in the Fragment he styled Beccaria the father of Censorial Jurisprudence."
+   }
   }
  },
  {
@@ -41076,5 +41086,142 @@
    "abstraction": "A body of concrete treaty rules and army manuals, not a general theory of war.",
    "hierarchy": "Works through sovereign states and their militaries while shielding the weakest in war: the wounded, prisoners and civilians."
   }
+ },
+ {
+  "id": "classical_criminology",
+  "name": "Classical criminology",
+  "root": false,
+  "root_axis": null,
+  "year": 1764,
+  "year_approx": false,
+  "place": "Milan",
+  "lat": 45.47,
+  "lon": 9.19,
+  "origin_src": "https://grokipedia.com/page/On_Crimes_and_Punishments",
+  "origin_note": "Beccaria wrote Dei delitti e delle pene in Milan with the Accademia dei Pugni; Marco Coltellini printed it anonymously at Livorno in July 1764 (Grokipedia). Morellet's French translation and Voltaire's commentary spread it in 1766. Place is Milan, where it was written.",
+  "thinkers": [
+   "Cesare Beccaria",
+   "Pietro Verri",
+   "Alessandro Verri",
+   "Jeremy Bentham"
+  ],
+  "parents": [
+   "enlightenment_liberalism",
+   "social_contract"
+  ],
+  "plain": "Beccaria's case for fair criminal law: crimes and punishments fixed by clear laws, penalties no harsher than needed to deter, and no torture or, in settled states, death penalty.",
+  "summary": "Beccaria's On Crimes and Punishments (1764): punish to deter, not to avenge; certainty over severity; laws, not judges, set penalties; no torture; lasting forced labor instead of death.",
+  "ratings": {
+   "platonism": 0,
+   "aristotelianism": 0,
+   "stoicism": 0,
+   "christianity": 0,
+   "gnosticism": 0,
+   "hermeticism": 0,
+   "enlightenment_liberalism": 3,
+   "marxism": 0,
+   "darwinism": 0,
+   "nietzsche": 0,
+   "critical_theory": 0,
+   "confucianism": 0,
+   "daoism": 0,
+   "buddhism": 0,
+   "vedanta": 0,
+   "islam": 0,
+   "judaism": 0,
+   "romanticism": 0,
+   "nationalism": 0,
+   "humor": 0,
+   "irony": 0,
+   "abstraction": -2,
+   "hierarchy": -2
+  },
+  "rationale": {
+   "platonism": "No clear debt to, or quarrel with, Platonism.",
+   "aristotelianism": "No clear debt to, or quarrel with, Aristotelianism.",
+   "stoicism": "No clear debt to, or quarrel with, Stoicism.",
+   "christianity": "Stance too weak to score: keeps religious and political justice apart and was put on the Index in 1766, but argues from utility, not against the faith.",
+   "gnosticism": "No clear debt to, or quarrel with, Gnosticism.",
+   "hermeticism": "No clear debt to, or quarrel with, Hermeticism.",
+   "enlightenment_liberalism": "Turns liberal limits on power into penal law: clear statutes, public trials, no torture, no judges' discretion (Grokipedia, On Crimes and Punishments).",
+   "marxism": "Comes before Marxism existed, so it cannot descend from it.",
+   "darwinism": "Comes before Darwinism existed, so it cannot descend from it.",
+   "nietzsche": "Comes before Nietzsche existed, so it cannot descend from it.",
+   "critical_theory": "Comes before Critical theory existed, so it cannot descend from it.",
+   "confucianism": "No real link to Confucianism.",
+   "daoism": "No real link to Daoism.",
+   "buddhism": "No real link to Buddhism.",
+   "vedanta": "No real link to Vedanta.",
+   "islam": "No clear debt to, or quarrel with, Islam.",
+   "judaism": "No clear debt to, or quarrel with, Judaism.",
+   "romanticism": "Comes before Romanticism existed, so it cannot descend from it.",
+   "nationalism": "Comes before Nationalism existed, so it cannot descend from it.",
+   "humor": "Not expressed through jokes or play.",
+   "irony": "Makes its case directly, without ironic distance.",
+   "abstraction": "Judges punishment by felt pain and by habit formed through the senses: 'motives that are the immediate objects of sense' (OLL, 1872 ed.).",
+   "hierarchy": "Rejects penalties that differ by rank: 'all citizens equally contract into society' (Grokipedia, Cesare Beccaria); keeps the sovereign's right to punish."
+  },
+  "stories": [],
+  "sources": [
+   "https://grokipedia.com/page/On_Crimes_and_Punishments",
+   "https://grokipedia.com/page/Cesare_Beccaria",
+   "https://grokipedia.com/page/Positivist_school_%28criminology%29",
+   "https://plato.stanford.edu/entries/bentham/"
+  ],
+  "domain": [
+   "politics",
+   "philosophy"
+  ],
+  "aliases": [
+   "Classical school of criminology",
+   "Beccaria's penal reform",
+   "Dei delitti e delle pene"
+  ],
+  "thrives_in": {
+   "historical": true,
+   "places": [
+    {
+     "place": "Milan (Accademia dei Pugni)",
+     "period": "1763-1764",
+     "src": "https://grokipedia.com/page/On_Crimes_and_Punishments",
+     "note": "Written in Milan from March 1763 to January 1764 amid the Accademia dei Pugni founded by Pietro Verri (Grokipedia)."
+    },
+    {
+     "place": "Tuscany",
+     "period": "1786",
+     "src": "https://grokipedia.com/page/Leopold_II%2C_Holy_Roman_Emperor",
+     "note": "Leopold's edict of November 30, 1786, abolished the death penalty and torture in Tuscany, influenced by Beccaria (Grokipedia)."
+    },
+    {
+     "place": "Russia (Nakaz)",
+     "period": "1767",
+     "src": "https://grokipedia.com/page/Nakaz",
+     "note": "Catherine II presented the Nakaz on August 10, 1767, drawing on Beccaria for its penal articles (Grokipedia)."
+    },
+    {
+     "place": "Revolutionary France",
+     "period": "1791",
+     "src": "https://grokipedia.com/page/On_Crimes_and_Punishments",
+     "note": "French revolutionary legislators cited Beccaria in the 1791 Penal Code (Grokipedia)."
+    }
+   ]
+  },
+  "edge_notes": {
+   "enlightenment_liberalism": {
+    "status": "documented",
+    "type": "influence",
+    "strength": "strong",
+    "src": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2193/Beccaria_1476_EBk_v6.0.pdf",
+    "note": "Beccaria names Montesquieu: 'The immortal Montesquieu has but slightly touched on this subject.' In 1766 he credited Montesquieu's Lettres Persanes and Helvétius with his turn to philosophy."
+   },
+   "social_contract": {
+    "status": "documented",
+    "type": "influence",
+    "strength": "moderate",
+    "src": "https://grokipedia.com/page/Social_contract",
+    "note": "Builds punishment on the 'social compact', but names no contract theorist; a 1765 commentary defended him against readers who took him for a Hobbesian, and the link to Hobbes or Rousseau is resemblance."
+   }
+  },
+  "parent_note": "Utilitarianism (1789) is later, so it is a child: Bentham found the utility principle in Beccaria (SEP, Bentham). Helvétius is a shared forerunner with Bentham; Hutcheson's similar formula is a resemblance only. Neither has a node. Chronosphere bridge: geo-beccaria-on-crimes-and-punishments-1764."
  }
 ]
