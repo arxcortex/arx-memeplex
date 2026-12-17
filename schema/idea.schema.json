@@ -620,6 +620,60 @@
           "minimum": -5,
           "maximum": 5
         }
+      },
+      "videos": {
+        "type": "array",
+        "description": "Optional. YouTube videos about the idea, shown as click-to-play cards in the side panel. Added through data updates only; the page has no video URLs built in.",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "title"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{11}$"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "short": {
+              "type": "boolean",
+              "description": "True for a vertical 9:16 Short."
+            }
+          }
+        }
+      },
+      "papers": {
+        "type": "array",
+        "description": "Optional. Research papers about the idea, shown as links in the side panel. Added through data updates only; the page has no paper URLs built in.",
+        "items": {
+          "type": "object",
+          "required": [
+            "title",
+            "url"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "url": {
+              "type": "string",
+              "pattern": "^https?://\\S+$"
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 240
+            }
+          }
+        }
       }
     }
   }
