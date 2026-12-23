@@ -101,7 +101,7 @@ Axis-specific anchors:
 | nietzsche | Will to power, revaluation of values | Christian or utilitarian egalitarian morality |
 | humor *(register)* | The idea lives in jokes (meme culture) | Humorless solemnity *as a stated principle* (rare; usually use 0) |
 | irony *(register)* | Post-irony, Romantic irony | Militant sincerity *as a stated principle* |
-| critical_theory | Frankfurt School (root idea), Foucauldian power analysis | Explicit defense of norms as natural and power-neutral |
+| critical_theory | Postmodernism (root idea), Frankfurt School, Foucauldian power analysis | Explicit defense of norms as natural and power-neutral |
 
 Review rules:
 - Score all 13 axes. Typically 3 to 5 are non-zero; every zero still gets a one-line reason ("Comes before X existed", "No clear debt to, or quarrel with, X"). Use null only when a judgment is genuinely impossible, and say why in the rationale.
@@ -220,4 +220,4 @@ Registers (`group: "register"`: **humor** and **irony**) describe the tone an id
 - Share card: no register rows on a root idea's card; a comparison omits register rows whenever either idea is a root.
 - Lens coloring: when a register is the active lens, root stars render neutral grey.
 
-Critical theory is a **tradition**, not a register. Its root idea is the Frankfurt School (`root_axis: "critical_theory"`). A root's `root_axis` does not have to match its own id.
+Critical theory is a **tradition**, not a register. Its root idea is postmodernism (`root_axis: "critical_theory"`); the Frankfurt School is a regular idea node scored +5 on it. A root's `root_axis` does not have to match its own id.
